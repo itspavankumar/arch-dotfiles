@@ -183,7 +183,7 @@ select_packages() {
     fi
 
     if [[ -d "$DOTFILES_DIR" ]]; then
-        if ask_yn "Restore dotfiles (hypr, kitty, rofi, btop, nwg-look) to ~/.config/?" "Y"; then
+        if ask_yn "Restore Hyprland dotfiles (hypr) to ~/.config/?" "Y"; then
             INSTALL_DOTFILES=true
         fi
     fi

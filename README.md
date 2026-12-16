@@ -38,7 +38,3 @@ cd arch-dotfiles
 ## Included Dotfiles (`dotfiles/.config/`)
 
 - `hypr/` — Modular Lua Hyprland configuration (`hyprland.lua`, `config/*.lua`)
-- `kitty/` — Kitty terminal config & theme
-- `rofi/` — Rofi launcher config (`gruvbox-dark`)
-- `btop/` — `btop` system monitor config
-- `nwg-look/` — GTK look & feel settings
